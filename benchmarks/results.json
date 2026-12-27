@@ -1,0 +1,345 @@
+{
+  "generatedAt": "2026-12-27T14:16:22.613Z",
+  "nodeVersion": "v22.22.3",
+  "configs": {
+    "astar": {
+      "heuristic": "octile",
+      "connectivity": 8,
+      "weight": 1,
+      "allowCornerCutting": false
+    },
+    "rrtStar": {
+      "stepSize": 2,
+      "rewireRadius": 4.5,
+      "goalBias": 0.12,
+      "maxIterations": 1500,
+      "goalTolerance": 1.5,
+      "seed": 42
+    },
+    "dstarLite": {
+      "heuristic": "octile",
+      "connectivity": 8,
+      "allowCornerCutting": false
+    },
+    "hybridAStar": {
+      "stepLength": 1.4,
+      "headingBins": 72,
+      "allowReverse": true,
+      "reversePenalty": 2,
+      "switchPenalty": 2.5,
+      "steerPenalty": 0.15,
+      "startHeadingDeg": 0,
+      "goalHeadingDeg": 0,
+      "goalPosTolerance": 1.5,
+      "goalHeadingToleranceDeg": 45,
+      "maxIterations": 15000,
+      "vehicle": {
+        "length": 1.8,
+        "width": 1.1,
+        "wheelbase": 1.3,
+        "maxSteerRad": 0.5585053606381855
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "preset": "open_field",
+      "planner": "A*",
+      "status": "found",
+      "timeMs": 3.77,
+      "nodesExpanded": 54,
+      "pathLengthM": 31.41,
+      "smoothnessDeg": 90,
+      "turnCount": 2,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "open_field",
+      "planner": "RRT*",
+      "status": "found",
+      "timeMs": 66.32,
+      "nodesExpanded": 1233,
+      "pathLengthM": 31.07,
+      "smoothnessDeg": 32.7,
+      "turnCount": 9,
+      "minClearanceM": 0.84,
+      "collisionFree": true
+    },
+    {
+      "preset": "open_field",
+      "planner": "D* Lite",
+      "status": "found",
+      "timeMs": 4.85,
+      "nodesExpanded": 38,
+      "pathLengthM": 31.41,
+      "smoothnessDeg": 90,
+      "turnCount": 2,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "open_field",
+      "planner": "Hybrid A*",
+      "status": "found",
+      "timeMs": 35.24,
+      "nodesExpanded": 214,
+      "pathLengthM": 30.8,
+      "smoothnessDeg": 144.7,
+      "turnCount": 42,
+      "minClearanceM": 1.34,
+      "collisionFree": true
+    },
+    {
+      "preset": "u_trap",
+      "planner": "A*",
+      "status": "found",
+      "timeMs": 5.17,
+      "nodesExpanded": 250,
+      "pathLengthM": 34.97,
+      "smoothnessDeg": 225,
+      "turnCount": 4,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "u_trap",
+      "planner": "RRT*",
+      "status": "found",
+      "timeMs": 38.34,
+      "nodesExpanded": 1033,
+      "pathLengthM": 33.93,
+      "smoothnessDeg": 172.9,
+      "turnCount": 10,
+      "minClearanceM": 1.36,
+      "collisionFree": true
+    },
+    {
+      "preset": "u_trap",
+      "planner": "D* Lite",
+      "status": "found",
+      "timeMs": 8.74,
+      "nodesExpanded": 222,
+      "pathLengthM": 34.97,
+      "smoothnessDeg": 225,
+      "turnCount": 4,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "u_trap",
+      "planner": "Hybrid A*",
+      "status": "found",
+      "timeMs": 14.08,
+      "nodesExpanded": 282,
+      "pathLengthM": 35,
+      "smoothnessDeg": 274.8,
+      "turnCount": 59,
+      "minClearanceM": 1.18,
+      "collisionFree": true
+    },
+    {
+      "preset": "dense_maze",
+      "planner": "A*",
+      "status": "found",
+      "timeMs": 9.22,
+      "nodesExpanded": 700,
+      "pathLengthM": 134.53,
+      "smoothnessDeg": 1170,
+      "turnCount": 20,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "dense_maze",
+      "planner": "RRT*",
+      "status": "no_path",
+      "timeMs": 8.14,
+      "nodesExpanded": 365,
+      "pathLengthM": 0,
+      "smoothnessDeg": 0,
+      "turnCount": 0,
+      "minClearanceM": null,
+      "collisionFree": false
+    },
+    {
+      "preset": "dense_maze",
+      "planner": "D* Lite",
+      "status": "found",
+      "timeMs": 14.72,
+      "nodesExpanded": 762,
+      "pathLengthM": 134.53,
+      "smoothnessDeg": 1170,
+      "turnCount": 20,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "dense_maze",
+      "planner": "Hybrid A*",
+      "status": "no_path",
+      "timeMs": 310.89,
+      "nodesExpanded": 10975,
+      "pathLengthM": 0,
+      "smoothnessDeg": 0,
+      "turnCount": 0,
+      "minClearanceM": null,
+      "collisionFree": false
+    },
+    {
+      "preset": "narrow_passage",
+      "planner": "A*",
+      "status": "found",
+      "timeMs": 0.18,
+      "nodesExpanded": 71,
+      "pathLengthM": 34.38,
+      "smoothnessDeg": 315,
+      "turnCount": 7,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "narrow_passage",
+      "planner": "RRT*",
+      "status": "no_path",
+      "timeMs": 14.78,
+      "nodesExpanded": 532,
+      "pathLengthM": 0,
+      "smoothnessDeg": 0,
+      "turnCount": 0,
+      "minClearanceM": null,
+      "collisionFree": false
+    },
+    {
+      "preset": "narrow_passage",
+      "planner": "D* Lite",
+      "status": "found",
+      "timeMs": 0.8,
+      "nodesExpanded": 103,
+      "pathLengthM": 34.38,
+      "smoothnessDeg": 225,
+      "turnCount": 5,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "narrow_passage",
+      "planner": "Hybrid A*",
+      "status": "no_path",
+      "timeMs": 505.44,
+      "nodesExpanded": 15000,
+      "pathLengthM": 0,
+      "smoothnessDeg": 0,
+      "turnCount": 0,
+      "minClearanceM": null,
+      "collisionFree": false
+    },
+    {
+      "preset": "dynamic_warehouse",
+      "planner": "A*",
+      "status": "found",
+      "timeMs": 0.85,
+      "nodesExpanded": 324,
+      "pathLengthM": 46.38,
+      "smoothnessDeg": 450,
+      "turnCount": 10,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "dynamic_warehouse",
+      "planner": "RRT*",
+      "status": "found",
+      "timeMs": 22.36,
+      "nodesExpanded": 1042,
+      "pathLengthM": 43.5,
+      "smoothnessDeg": 190,
+      "turnCount": 14,
+      "minClearanceM": 0.91,
+      "collisionFree": true
+    },
+    {
+      "preset": "dynamic_warehouse",
+      "planner": "D* Lite",
+      "status": "found",
+      "timeMs": 3.45,
+      "nodesExpanded": 413,
+      "pathLengthM": 46.38,
+      "smoothnessDeg": 270,
+      "turnCount": 6,
+      "minClearanceM": 1,
+      "collisionFree": true
+    },
+    {
+      "preset": "dynamic_warehouse",
+      "planner": "Hybrid A*",
+      "status": "found",
+      "timeMs": 10.47,
+      "nodesExpanded": 354,
+      "pathLengthM": 44.8,
+      "smoothnessDeg": 405.1,
+      "turnCount": 102,
+      "minClearanceM": 1.26,
+      "collisionFree": true
+    }
+  ],
+  "dynamicReplans": [
+    {
+      "preset": "open_field",
+      "stepsAdvanced": 3,
+      "robotCellBeforeBlock": {
+        "x": 7,
+        "y": 13
+      },
+      "blockedCell": {
+        "x": 8,
+        "y": 13
+      },
+      "statusAfterReplan": "found",
+      "replanMs": 5.86,
+      "dstarReplanNodes": 55,
+      "astarBaselineNodes": 32,
+      "nodeReductionPct": -71.9,
+      "pathLengthAfterM": 29.83,
+      "collisionFreeAfter": true
+    },
+    {
+      "preset": "dense_maze",
+      "stepsAdvanced": 3,
+      "robotCellBeforeBlock": {
+        "x": 5,
+        "y": 5
+      },
+      "blockedCell": {
+        "x": 5,
+        "y": 6
+      },
+      "statusAfterReplan": "found",
+      "replanMs": 1.36,
+      "dstarReplanNodes": 9,
+      "astarBaselineNodes": 709,
+      "nodeReductionPct": 98.7,
+      "pathLengthAfterM": 131.7,
+      "collisionFreeAfter": true
+    },
+    {
+      "preset": "dynamic_warehouse",
+      "stepsAdvanced": 3,
+      "robotCellBeforeBlock": {
+        "x": 5,
+        "y": 19
+      },
+      "blockedCell": {
+        "x": 6,
+        "y": 18
+      },
+      "statusAfterReplan": "found",
+      "replanMs": 0.33,
+      "dstarReplanNodes": 0,
+      "astarBaselineNodes": 189,
+      "nodeReductionPct": 100,
+      "pathLengthAfterM": 42.14,
+      "collisionFreeAfter": true
+    }
+  ]
+}

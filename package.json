@@ -1,0 +1,21 @@
+{
+  "name": "path-planning-arena",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive path planning visualizer and benchmark arena (A*, RRT*, D* Lite, Hybrid A*).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "node --input-type=module -e \"import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { build } from 'esbuild'; const out = path.join(os.tmpdir(), 'ppa-bench-' + process.pid + '.mjs'); try { await build({ entryPoints: ['benchmarks/runBenchmarks.ts'], bundle: true, platform: 'node', format: 'esm', target: 'node22', outfile: out, logLevel: 'warning' }); execFileSync(process.execPath, [out], { stdio: 'inherit' }); } finally { fs.rmSync(out, { force: true }); }\""
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
